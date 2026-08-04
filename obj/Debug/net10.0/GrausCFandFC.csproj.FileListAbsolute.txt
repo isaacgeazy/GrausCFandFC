@@ -1,0 +1,14 @@
+C:\Users\Isaac\Estudos\GrausCFandFC\bin\Debug\net10.0\GrausCFandFC.exe
+C:\Users\Isaac\Estudos\GrausCFandFC\bin\Debug\net10.0\GrausCFandFC.deps.json
+C:\Users\Isaac\Estudos\GrausCFandFC\bin\Debug\net10.0\GrausCFandFC.runtimeconfig.json
+C:\Users\Isaac\Estudos\GrausCFandFC\bin\Debug\net10.0\GrausCFandFC.dll
+C:\Users\Isaac\Estudos\GrausCFandFC\bin\Debug\net10.0\GrausCFandFC.pdb
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.AssemblyInfoInputs.cache
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.AssemblyInfo.cs
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.csproj.CoreCompileInputs.cache
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.dll
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\refint\GrausCFandFC.dll
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.pdb
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.genruntimeconfig.cache
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\ref\GrausCFandFC.dll
