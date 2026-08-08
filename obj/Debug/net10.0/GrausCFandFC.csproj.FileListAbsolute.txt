@@ -12,3 +12,4 @@ C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\refint\GrausCFandFC.dll
 C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.pdb
 C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.genruntimeconfig.cache
 C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\ref\GrausCFandFC.dll
+C:\Users\Isaac\Estudos\GrausCFandFC\obj\Debug\net10.0\GrausCFandFC.sourcelink.json

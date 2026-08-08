@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GrausCFandFC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f62119e13f27be298d2b8ab19e51f9fca67f897c")]
 [assembly: System.Reflection.AssemblyProductAttribute("GrausCFandFC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GrausCFandFC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
